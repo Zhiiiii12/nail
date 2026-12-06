@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>Quiz: Would you survive if you were a dog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="fullscreen-wrapper" id="fullscreenWrapper">
+    <canvas id="outputCanvas"></canvas>
+    <div id="interactiveLayer" class="interactive-layer"></div>
+    
+    <div class="health-container">
+      <div class="health-bar-container" id="healthBarContainer">
+        <div class="health-bar-fill" id="healthBarFill"></div>
+      </div>
+      <div class="health-text">HEALTH</div>
+    </div>
+    
+    <div class="gameover-overlay" id="gameoverOverlay">
+      <button class="btn revive-btn" id="reviveBtn">RESPAWN</button>
+      <div class="revive-progress-container">
+        <div class="revive-progress-fill" id="reviveProgressFill"></div>
+      </div>
+    </div>
+
+    <div class="minimal-controls">
+      <button class="icon-btn" id="startBtn" title="camera">📷</button>
+      <button class="icon-btn" id="switchBtn" title="clows" disabled>🔄</button>
+      <div class="paw-badge" title="当前爪子">
+        <img id="pawPreview" src="" alt="">
+        <span id="imageCounter">1 / 6</span>
+      </div>
+      <div class="status" id="status">preparing...</div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands@0.4.1675469240/hands.js" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>
